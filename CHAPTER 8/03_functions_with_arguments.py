@@ -2,7 +2,7 @@ def greet(name , ending):
 
     print("Good day! " +  name)
     print(ending)
-    return "ok"                   
+    return "APPROVE"                   
 
 a = greet("Ritesh","THANK YOU")   
 print(a)
