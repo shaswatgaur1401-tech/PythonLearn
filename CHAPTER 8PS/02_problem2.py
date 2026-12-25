@@ -4,6 +4,6 @@ def converter(c):           # Rule: def() ke parentheses () mein wahi values (pa
     f = (c * 9/5) + 32      
     return f                # 'f' return ho raha hai
 
-c = int(input("Enter temperature in °C: "))
+c = float(input("Enter temperature in °C: "))
 
 print(f"{converter(c)}°F")      # here we called the function 'converter(c)'
