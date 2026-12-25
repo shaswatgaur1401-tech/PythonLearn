@@ -7,7 +7,7 @@ factorial(4) = 4 x 3 x 2 x 1
 factorial(5) = 5 x 4 x 3 x 2 x 1
 factorial(n) = n x n-1 x ...... x 3 x 2 x 1
 
-factorial(n) = n x factorial(n-1)              # factorial(n) literally means this so it's factorial finding formula
+factorial(n) = n x factorial(n-1)              # it's a factorial finding formula
 
 '''
 
